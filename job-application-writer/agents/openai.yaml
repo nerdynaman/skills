@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Application Writer"
+  short_description: "Tailor application text to a JD using my resume"
+  default_prompt: "Use $job-application-writer to ask for a job URL or JD, read my saved resume URL, and draft a concise application role description with supported JD keywords."
