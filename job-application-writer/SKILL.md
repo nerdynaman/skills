@@ -35,7 +35,7 @@ For email, use `Application for [exact role] ([readable requisition ID]) | Naman
 
 Keep location, relocation, work authorization and visa sponsorship out of outreach emails and follow-ups. Handle them separately when a form asks or the user wants to discuss eligibility.
 
-Mention the attached resume and ask for one thing the recipient can do, such as an interview, referral or introduction. Close with a short offer to help with another problem the team is working on. Sign with the user's name.
+Mention the attached resume. End with a direct request for an interview or a referral to the hiring team. Tailor the request to the recipient’s role. When their involvement in hiring is unclear, include an option to connect the applicant with the person hiring for the role. Close with a short offer to help with another problem the team is working on. Sign with the user's name.
 
 ## Gmail and Relay
 
@@ -61,7 +61,7 @@ I’m reaching out about the [Role] opening at [Company]. I saw that [Product] c
 
 I work on the platform engineering team as a SWE at Oracle Cloud Infrastructure. I worked on an incident agent that checks logs and metrics, pulls up similar incidents, and writes its findings back to the ticket. I also own the pipeline that feeds our OpenSearch security platform. It handles about a million records a second across regions.
 
-I’ve attached my resume. Would you be up for a short call about the role? If there’s another problem you think I could help your team solve, I’d love to work on that too.
+I’ve attached my resume. Could you help get my profile considered for an interview, or connect me with the person hiring for this role? If there’s another problem you think I could help your team solve, I’d love to work on that too.
 
 [Full official job URL]
 
@@ -80,7 +80,7 @@ I’m reaching out about the [Backend role] opening at [Company]. Your rollout g
 
 I work on the platform engineering team as a SWE at Oracle Cloud Infrastructure. I own the pipeline that writes security events to OpenSearch. When it falls behind, it can clear an hour of backed-up events in about five minutes.
 
-I’ve attached my resume. Could you put me in touch with the engineer hiring for the team? If there’s another problem at your company where my security platform experience would be useful, I’d be happy to help with that too.
+I’ve attached my resume. Could you put my profile forward to the hiring team for an interview for this role? If there’s another problem at your company where my security platform experience would be useful, I’d be happy to help with that too.
 
 [Full official job URL]
 
