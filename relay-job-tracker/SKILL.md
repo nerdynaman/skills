@@ -5,7 +5,7 @@ description: Record job openings, confirmed recruiter emails and submitted appli
 
 # Relay job tracker
 
-A direct request to update Relay or a yes to the [job outreach](../job-outreach/SKILL.md) prompt authorizes the agreed records. If the user has given no preference, name the opening or outreach you would save and ask once whether to record it in Relay. Wait for an affirmative answer before writing anything. A decline ends the tracking step.
+A direct request to update Relay or a yes to the [job application writer](../job-application-writer/SKILL.md) prompt authorizes the agreed records. If the user has given no preference, name the opening or outreach you would save and ask once whether to record it in Relay. Wait for an affirmative answer before writing anything. A decline ends the tracking step.
 
 Use the running Relay **Applications** tracker on the machine that holds the user’s records. Its default address is `http://127.0.0.1:4317`. Read `GET /api/applications` to match each opening by its full employer posting URL. If the same requisition is already tracked under another URL, use its saved URL in `jobUrls`. Relay also publishes its [local action reference](http://127.0.0.1:4317/api/applications/agent).
 

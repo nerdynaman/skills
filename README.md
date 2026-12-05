@@ -2,17 +2,18 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Format-SKILL.md-7C3AED" alt="Markdown skill format">
-  <img src="https://img.shields.io/badge/Skills-3-334155" alt="Three focused skills">
+  <img src="https://img.shields.io/badge/Skills-4-334155" alt="Four skills">
 </p>
 
-Three focused agent skills: **understand technical articles**, **write grounded job-application messages** and **create concise visual READMEs**. Each is a readable Markdown playbook in its own folder.
+Four skills cover technical articles, job applications and outreach, opt-in Relay tracking, and visual READMEs. Each has a `SKILL.md` in its own folder.
 
 ## Pick a skill
 
 | Skill | What it does |
 | --- | --- |
 | [Understand technical articles](Understand-technical-articles/SKILL.md) | Explains a technical article through eight questions, then helps you explore a chosen topic more deeply. |
-| [Job application message](job-application-message/SKILL.md) | Writes an 80–120-word hiring-team message connecting a specific role to relevant, verified experience. |
+| [Job application writer](job-application-writer/SKILL.md) | Researches the role and product, asks which message format to use, and writes application answers or individual outreach emails. Can prepare Gmail drafts and send on request. |
+| [Relay job tracker](relay-job-tracker/SKILL.md) | Records agreed openings, confirmed outreach and submitted applications in Relay. |
 | [Polish README](polish-readme/SKILL.md) | Builds a concise, factual repository front page with useful visuals; handles descriptions and publishing when requested. |
 
 ```mermaid
@@ -33,11 +34,11 @@ Point your agent at the skill’s `SKILL.md`, or copy its folder into the skill 
 
 > Read `Understand-technical-articles/SKILL.md` and use it to explain this article: [link].
 
-> Read `job-application-message/SKILL.md` and draft a message for this job description: [text].
+> Use `job-application-writer/SKILL.md` to draft an email to the hiring manager for this opening. Help me choose the angle first.
 
 > Read `polish-readme/SKILL.md` and improve this repo’s README with useful visuals. Keep the repository visibility unchanged.
 
-**Personalize before reuse:** the job-message skill contains the author’s background. Replace it with your own verified experience before drafting applications.
+The job application writer uses the author’s résumé and examples. Replace them with your own verified experience before reusing it.
 
 ## What to expect
 
