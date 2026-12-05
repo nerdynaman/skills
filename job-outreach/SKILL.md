@@ -1,6 +1,6 @@
 ---
 name: job-outreach
-description: Automatically use this skill when the user asks to draft or send job outreach emails to named hiring contacts, including follow-ups about an existing shortlist. Prepare individual Gmail messages with tailored résumé evidence and full posting URLs.
+description: Automatically use this skill when the user asks to draft, revise or send job outreach emails to named hiring contacts, including cold emails and follow-ups about an existing shortlist. Prepare individual Gmail messages with tailored résumé evidence and full posting URLs.
 ---
 
 # Job outreach
@@ -10,9 +10,9 @@ Use the supplied shortlist and confirmed contacts. Build one draft per person us
 ## Prepare the batch
 
 1. Match each contact to the company and intended roles. Use the exact public role titles and full official posting URLs. Recover missing URLs from the shortlist or employer's job board. Flag any unresolved recipient or posting and continue with the complete entries.
-2. Write a short, personal note using Naman's supplied or previously approved résumé. Open with interest in the roles, then use “I’m an MTS on the Platform Engineering team at Oracle Cloud Infrastructure.” Tailor the next sentence to the role with supported experience in the data platform, underlying infrastructure, low-latency production systems, identity and access management, or production AI agents. Apply the user's corrections and keep any claims about application status factual.
+2. Before writing or revising a draft, read the [cold email examples](references/cold-emails.md). Choose the closest one for tone and structure. In plain first-person language, name the opening and a specific piece of the team’s work that interests Naman. Use “I’m an MTS on the Platform Engineering team at Oracle Cloud Infrastructure.” Pick a relevant detail he has confirmed about data platforms, infrastructure, low-latency systems, identity and access management, or production AI agents. Use the current recipient and posting, Naman’s résumé and his latest corrections. Keep any mention of application status factual.
 3. For the subject, use “Application for [Role] ([Job ID]) | Naman Aggarwal, Oracle Cloud” when there is a readable requisition ID. If the only identifier is a UUID, use “Application for [Role] | Naman Aggarwal, Oracle Cloud.” For multiple roles, name them concisely in the subject and give each exact title and full, clickable URL on its own line in the body. Include the full URL for single-role emails too. A UUID belongs only inside its URL.
-4. Close with a concise request like “I’d welcome the chance to interview. If my background looks like a fit, would you be open to referring me or pointing me to the right person on the hiring team? I’ve attached my résumé for context.” Sign as Naman Aggarwal. When the user asks for wording review first, show the template or sample and wait for approval.
+4. Ask for something the recipient can answer, such as a short call, a referral or the right person to contact. Ask about sponsorship when Naman needs it and the posting leaves it unclear. Mention the attached résumé and sign as Naman Aggarwal. When the user asks for wording review first, show the actual draft and wait for approval.
 
 ## Draft and send
 
